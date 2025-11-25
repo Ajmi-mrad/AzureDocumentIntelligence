@@ -1,0 +1,6 @@
+# Environment Variables
+python-dotenv==1.0.0
+
+# Azure AI Document Intelligence
+azure-ai-documentintelligence==1.0.0b1
+azure-core==1.29.5
